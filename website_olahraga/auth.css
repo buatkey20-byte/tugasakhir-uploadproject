@@ -1,0 +1,97 @@
+/* auth.css - Tema Lakers */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top left, #f7d354, #7b2cbf, #240046);
+    background-attachment: fixed;
+    background-size: 200% 200%;
+    animation: moveBg 8s ease infinite;
+    color: #fff;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes moveBg {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background: rgba(20, 20, 20, 0.7);
+    border-radius: 20px;
+    padding: 40px 60px;
+    box-shadow: 0 0 25px rgba(247, 211, 84, 0.6), 0 0 40px rgba(123, 44, 191, 0.4);
+    text-align: center;
+    width: 350px;
+    backdrop-filter: blur(10px);
+}
+
+h2 {
+    color: #f7d354;
+    text-shadow: 0 0 10px #f7d354, 0 0 20px #7b2cbf;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    box-shadow: 0 0 8px #f7d354, 0 0 15px #7b2cbf;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+button, input[type="submit"] {
+    background: linear-gradient(90deg, #f7d354, #7b2cbf);
+    border: none;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+button:hover, input[type="submit"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #f7d354, 0 0 40px #7b2cbf;
+}
+
+p {
+    margin-top: 20px;
+    color: #eee;
+}
+
+a {
+    color: #f7d354;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #7b2cbf;
+}

@@ -1,0 +1,143 @@
+/* style.css - Tema Lakers Futuristik */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(135deg, #240046, #7b2cbf, #f7d354);
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 32px;
+    text-shadow: 0 0 15px #f7d354, 0 0 25px #7b2cbf;
+    letter-spacing: 1px;
+}
+
+a {
+    color: #f7d354;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+    text-shadow: 0 0 10px #7b2cbf, 0 0 20px #f7d354;
+}
+
+/* Tombol umum */
+button, .btn, input[type="submit"] {
+    background: linear-gradient(90deg, #f7d354, #7b2cbf);
+    border: none;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px #f7d354, 0 0 20px #7b2cbf;
+}
+
+button:hover, .btn:hover, input[type="submit"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #f7d354, 0 0 40px #7b2cbf;
+    background: linear-gradient(90deg, #7b2cbf, #f7d354);
+}
+
+/* Tabel */
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(123, 44, 191, 0.6);
+    background: rgba(20, 20, 20, 0.6);
+    backdrop-filter: blur(10px);
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+th {
+    background: rgba(123, 44, 191, 0.8);
+    color: #f7d354;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+td {
+    color: #fff;
+    font-size: 14px;
+}
+
+tr:hover {
+    background: rgba(247, 211, 84, 0.2);
+}
+
+/* Link aksi (edit, hapus) */
+.action-links a {
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: #fff;
+    margin: 0 3px;
+    transition: 0.3s;
+}
+
+.action-links a:nth-child(1) {
+    background: #7b2cbf;
+}
+
+.action-links a:nth-child(2) {
+    background: #f7d354;
+    color: #000;
+}
+
+.action-links a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #f7d354, 0 0 15px #7b2cbf;
+}
+
+/* Form tambah/edit */
+form {
+    width: 300px;
+    margin: 30px auto;
+    background: rgba(20, 20, 20, 0.7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(123, 44, 191, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+input[type="text"], input[type="number"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 10px #f7d354, 0 0 15px #7b2cbf;
+}
